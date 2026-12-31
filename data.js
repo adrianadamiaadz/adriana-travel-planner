@@ -64,7 +64,7 @@
           startDate: '2027-04-04',
           endDate: '2027-04-08',
           travelers: 2,
-          cover: 'assets/kyoto.jpg',
+          cover: './kyoto.jpg',
           notes: 'Cherry blossom season itinerary balancing historic Kyoto ryokan stays with Tokyo cafes, design shops, and great ramen.',
           budgetTargets: {
             flights: 2100,
@@ -233,7 +233,7 @@
           startDate: '2027-07-12',
           endDate: '2027-07-16',
           travelers: 2,
-          cover: 'assets/amalfi.jpg',
+          cover: './amalfi.jpg',
           notes: 'Coastal drives, Positano cliffside aperitivos, ferry to Capri, and lemon grove cooking class in Ravello.',
           budgetTargets: {
             flights: 1650,
